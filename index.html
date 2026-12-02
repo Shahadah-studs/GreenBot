@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenBot — Interactive Virtual Robot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hud">
+    <div class="bot-badge">
+      <span class="status-dot"></span>
+      <h1>GreenBot</h1>
+    </div>
+    <p class="ui-hint">Move mouse to look • Click anywhere or use Arrow Keys to walk • Click GreenBot to say hi</p>
+  </header>
+
+  <div id="stage">
+    <div id="greenbot" class="idle" role="button" tabindex="0" aria-label="GreenBot">
+      <!-- Speech Bubble -->
+      <div id="speech-bubble" class="hidden">Beep! Hi, I'm GreenBot!</div>
+
+      <!-- Head Assembly -->
+      <div id="head">
+        <div class="antenna">
+          <div class="antenna-stem"></div>
+          <div class="antenna-bulb"></div>
+        </div>
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+        <div class="helmet">
+          <div class="visor">
+            <div id="eyes">
+              <div class="eye left"></div>
+              <div class="eye right"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Torso Assembly -->
+      <div id="torso">
+        <div class="chest-plate">
+          <div class="core-light"></div>
+        </div>
+        <div class="arm left"></div>
+        <div class="arm right"></div>
+      </div>
+
+      <!-- Feet Assembly -->
+      <div id="feet">
+        <div class="foot left"></div>
+        <div class="foot right"></div>
+      </div>
+
+      <!-- Ground Shadow -->
+      <div class="shadow"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./dist/app.js"></script>
+</body>
+</html>
