@@ -23,6 +23,7 @@ class GreenBot {
     "Systems green and ready!",
     "Where are we walking next?",
     "Boop! Navy & emerald power!",
+ "Beep! How are you now?",
   ];
 
   constructor() {
